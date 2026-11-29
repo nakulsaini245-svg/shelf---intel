@@ -1,0 +1,48 @@
+{
+ "question": "How are sales doing in Gurugram this week?",
+ "text": "The focal brand sold 2883 units (\u20b9262,776 GMV) in Gurugram over day 83 to day 89 [E1].\nThat is -3.4% versus the same days a week earlier (2983 units) [E1].\nThis comes from the first-party sell-out feed, which scraping failures do not affect.",
+ "abstained": false,
+ "abstain_reason": "",
+ "warnings": [],
+ "evidence": [
+  {
+   "id": "E1",
+   "tool": "focal_sales",
+   "tables": [
+    "fact_focal_sellout",
+    "dim_location"
+   ],
+   "params": {
+    "platform": null,
+    "zone": "Gurugram",
+    "d0": 83,
+    "d1": 89
+   },
+   "values": {
+    "units": 2883,
+    "gmv_rs": 262776,
+    "prior_week_units": 2983,
+    "prior_week_gmv_rs": 270485,
+    "units_vs_prior_week_pct": -3.4
+   },
+   "as_of_day": 89,
+   "row_count": 1638,
+   "sql": null,
+   "flags": [
+    "FIRST_PARTY"
+   ],
+   "note": "focal brand first-party sell-out; compared with the same days one week earlier"
+  }
+ ],
+ "generator": "template",
+ "grounded": true,
+ "grounding_notes": "",
+ "fallback_reason": "",
+ "intent": "sales",
+ "as_of": 89,
+ "latency_ms": 8.2,
+ "tokens_in": 0,
+ "tokens_out": 0,
+ "cached": false,
+ "data_digest": "3f1b674dec220724"
+}

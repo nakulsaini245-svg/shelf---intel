@@ -1,0 +1,48 @@
+{
+ "question": "How are focal brand sales this week?",
+ "text": "The focal brand sold 26746 units (\u20b92,361,024 GMV) in all platforms and zones over day 83 to day 89 [E1].\nThat is -8.4% versus the same days a week earlier (29213 units) [E1].\nThis comes from the first-party sell-out feed, which scraping failures do not affect.",
+ "abstained": false,
+ "abstain_reason": "",
+ "warnings": [],
+ "evidence": [
+  {
+   "id": "E1",
+   "tool": "focal_sales",
+   "tables": [
+    "fact_focal_sellout",
+    "dim_location"
+   ],
+   "params": {
+    "platform": null,
+    "zone": null,
+    "d0": 83,
+    "d1": 89
+   },
+   "values": {
+    "units": 26746,
+    "gmv_rs": 2361024,
+    "prior_week_units": 29213,
+    "prior_week_gmv_rs": 2554168,
+    "units_vs_prior_week_pct": -8.4
+   },
+   "as_of_day": 89,
+   "row_count": 15113,
+   "sql": null,
+   "flags": [
+    "FIRST_PARTY"
+   ],
+   "note": "focal brand first-party sell-out; compared with the same days one week earlier"
+  }
+ ],
+ "generator": "template",
+ "grounded": true,
+ "grounding_notes": "",
+ "fallback_reason": "",
+ "intent": "sales",
+ "as_of": 89,
+ "latency_ms": 5.4,
+ "tokens_in": 0,
+ "tokens_out": 0,
+ "cached": false,
+ "data_digest": "3f1b674dec220724"
+}

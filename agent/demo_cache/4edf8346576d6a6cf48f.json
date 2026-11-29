@@ -1,0 +1,19 @@
+{
+ "question": "Forecast next week's sales",
+ "text": "I can't answer that reliably: this copilot reports what happened up to the as-of day; it does not forecast. I can answer: a daily action brief, top incidents by revenue at risk, availability, focal-brand sales, price position, sponsored-slot share and scrape data quality (optionally for one platform P1-P3 and one zone), or a read-only `SQL:` query.",
+ "abstained": true,
+ "abstain_reason": "this copilot reports what happened up to the as-of day; it does not forecast",
+ "warnings": [],
+ "evidence": [],
+ "generator": "rules",
+ "grounded": true,
+ "grounding_notes": "",
+ "fallback_reason": "",
+ "intent": "unsupported",
+ "as_of": 89,
+ "latency_ms": 0.0,
+ "tokens_in": 0,
+ "tokens_out": 0,
+ "cached": false,
+ "data_digest": "3f1b674dec220724"
+}

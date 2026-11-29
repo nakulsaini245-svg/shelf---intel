@@ -1,0 +1,102 @@
+{
+ "question": "What should I do today?",
+ "text": "# What to do today: 2026-11-20 (day 89)\n\n## 1. Data health\nNo scrape degradation detected on the last two days (failure rate 4.0%) [E1].\nLimit: scrapes that were silently stale but logged as successful cannot be detected from the logs.\n\n## 2. Do now\nNo incidents were first flagged in the last 5 days [E2].\n\n## 3. Watch list\nNothing on the watch list.\n\n## 4. Pulse\nFocal brand sold 26746 units (\u20b92,361,024 GMV) over day 83 to day 89, -8.4% versus the prior week [E3].\n\n## 5. What this brief does not cover\nCompetitor sales are not observed. Intervention costs and recoverable shares are assumptions. The detector flags changes; it does not establish their cause.",
+ "abstained": false,
+ "abstain_reason": "",
+ "warnings": [],
+ "evidence": [
+  {
+   "id": "E1",
+   "tool": "data_quality",
+   "tables": [
+    "scrape_log",
+    "dim_location"
+   ],
+   "params": {
+    "platform": null,
+    "zone": null,
+    "d0": 88,
+    "d1": 89
+   },
+   "values": {
+    "attempts": 1624,
+    "failed": 65,
+    "fail_rate_pct": 4.0,
+    "typical_fail_rate_pct": 3.1,
+    "n_degraded_cell_days": 0,
+    "degraded": []
+   },
+   "as_of_day": 89,
+   "row_count": 48,
+   "sql": null,
+   "flags": [],
+   "note": "failure = failed scrape attempts / attempts (unserviceable excluded); degraded = rate >= 20% and >= 3x its own typical rate"
+  },
+  {
+   "id": "E2",
+   "tool": "top_incidents",
+   "tables": [
+    "incidents",
+    "fact_focal_sellout"
+   ],
+   "params": {
+    "platform": null,
+    "zone": null,
+    "as_of": 89,
+    "k": 10,
+    "lookback_days": 5
+   },
+   "values": {
+    "n_incidents": 0,
+    "n_act": 0,
+    "k": 0
+   },
+   "as_of_day": 89,
+   "row_count": 0,
+   "sql": null,
+   "flags": [
+    "NO_DATA"
+   ],
+   "note": "ranked by estimated net benefit = recoverable share x estimated lost Rs - assumed intervention cost (assumptions, not measured)"
+  },
+  {
+   "id": "E3",
+   "tool": "focal_sales",
+   "tables": [
+    "fact_focal_sellout",
+    "dim_location"
+   ],
+   "params": {
+    "platform": null,
+    "zone": null,
+    "d0": 83,
+    "d1": 89
+   },
+   "values": {
+    "units": 26746,
+    "gmv_rs": 2361024,
+    "prior_week_units": 29213,
+    "prior_week_gmv_rs": 2554168,
+    "units_vs_prior_week_pct": -8.4
+   },
+   "as_of_day": 89,
+   "row_count": 15113,
+   "sql": null,
+   "flags": [
+    "FIRST_PARTY"
+   ],
+   "note": "focal brand first-party sell-out; compared with the same days one week earlier"
+  }
+ ],
+ "generator": "template",
+ "grounded": true,
+ "grounding_notes": "",
+ "fallback_reason": "",
+ "intent": "brief",
+ "as_of": 89,
+ "latency_ms": 4911.5,
+ "tokens_in": 0,
+ "tokens_out": 0,
+ "cached": false,
+ "data_digest": "3f1b674dec220724"
+}

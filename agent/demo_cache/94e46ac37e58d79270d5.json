@@ -1,0 +1,77 @@
+{
+ "question": "How is our price position on P2 over the last 7 days?",
+ "text": "Over day 83 to day 89 in P2, the focal brand's mean shelf price was \u20b9116 (+1.1% vs a week earlier) and competitors' was \u20b9102 (+0.1%) [E2], from 41650 successful price reads [E2].\nThis is a mean over whatever SKUs were scraped, not a like-for-like price index.",
+ "abstained": false,
+ "abstain_reason": "",
+ "warnings": [],
+ "evidence": [
+  {
+   "id": "E1",
+   "tool": "data_quality",
+   "tables": [
+    "scrape_log",
+    "dim_location"
+   ],
+   "params": {
+    "platform": "P2",
+    "zone": null,
+    "d0": 83,
+    "d1": 89
+   },
+   "values": {
+    "attempts": 1960,
+    "failed": 100,
+    "fail_rate_pct": 5.1,
+    "typical_fail_rate_pct": 4.5,
+    "n_degraded_cell_days": 0,
+    "degraded": []
+   },
+   "as_of_day": 89,
+   "row_count": 56,
+   "sql": null,
+   "flags": [],
+   "note": "failure = failed scrape attempts / attempts (unserviceable excluded); degraded = rate >= 20% and >= 3x its own typical rate"
+  },
+  {
+   "id": "E2",
+   "tool": "price_position",
+   "tables": [
+    "fact_listing_daily",
+    "dim_sku",
+    "dim_brand"
+   ],
+   "params": {
+    "platform": "P2",
+    "zone": null,
+    "d0": 83,
+    "d1": 89,
+    "dq_ref": "E1"
+   },
+   "values": {
+    "focal_mean_price_cur_rs": 116.37,
+    "competitor_mean_price_cur_rs": 101.85,
+    "focal_mean_price_prior_rs": 115.11,
+    "competitor_mean_price_prior_rs": 101.78,
+    "n_price_reads": 41650,
+    "focal_price_change_pct": 1.1,
+    "competitor_price_change_pct": 0.1
+   },
+   "as_of_day": 89,
+   "row_count": 41650,
+   "sql": null,
+   "flags": [],
+   "note": "mean shelf price of successful scrapes vs the same days one week earlier (mix of SKUs held implicit; not a like-for-like index)"
+  }
+ ],
+ "generator": "template",
+ "grounded": true,
+ "grounding_notes": "",
+ "fallback_reason": "",
+ "intent": "price",
+ "as_of": 89,
+ "latency_ms": 22.3,
+ "tokens_in": 0,
+ "tokens_out": 0,
+ "cached": false,
+ "data_digest": "3f1b674dec220724"
+}

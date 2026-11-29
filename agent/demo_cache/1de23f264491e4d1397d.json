@@ -1,0 +1,78 @@
+{
+ "question": "What is our sponsored search share on P3 this week?",
+ "text": "The focal brand held 25.9% of sponsored search slots in P3 over day 83 to day 89 (-2.2 points vs a week earlier) [E2], out of 13447 sponsored slots [E2].\nThe largest competitor was Milkora at 39.6% (+1.4 points) [E2].",
+ "abstained": false,
+ "abstain_reason": "",
+ "warnings": [],
+ "evidence": [
+  {
+   "id": "E1",
+   "tool": "data_quality",
+   "tables": [
+    "scrape_log",
+    "dim_location"
+   ],
+   "params": {
+    "platform": "P3",
+    "zone": null,
+    "d0": 83,
+    "d1": 89
+   },
+   "values": {
+    "attempts": 1848,
+    "failed": 51,
+    "fail_rate_pct": 2.8,
+    "typical_fail_rate_pct": 3.0,
+    "n_degraded_cell_days": 0,
+    "degraded": []
+   },
+   "as_of_day": 89,
+   "row_count": 56,
+   "sql": null,
+   "flags": [],
+   "note": "failure = failed scrape attempts / attempts (unserviceable excluded); degraded = rate >= 20% and >= 3x its own typical rate"
+  },
+  {
+   "id": "E2",
+   "tool": "ad_share",
+   "tables": [
+    "fact_search_visibility",
+    "dim_sku",
+    "dim_brand"
+   ],
+   "params": {
+    "platform": "P3",
+    "zone": null,
+    "d0": 83,
+    "d1": 89,
+    "dq_ref": "E1"
+   },
+   "values": {
+    "sponsored_slots": 13447,
+    "prior_week_sponsored_slots": 13524,
+    "focal_sponsored_share_pct": 25.9,
+    "focal_sponsored_share_prior_pct": 28.1,
+    "focal_share_change_pp": -2.2,
+    "top_competitor": "Milkora",
+    "top_competitor_share_pct": 39.6,
+    "top_competitor_share_change_pp": 1.4
+   },
+   "as_of_day": 89,
+   "row_count": 13447,
+   "sql": null,
+   "flags": [],
+   "note": "share of sponsored search slots (positions 1,4,7) by brand vs the same days one week earlier"
+  }
+ ],
+ "generator": "template",
+ "grounded": true,
+ "grounding_notes": "",
+ "fallback_reason": "",
+ "intent": "ad_share",
+ "as_of": 89,
+ "latency_ms": 21.4,
+ "tokens_in": 0,
+ "tokens_out": 0,
+ "cached": false,
+ "data_digest": "3f1b674dec220724"
+}

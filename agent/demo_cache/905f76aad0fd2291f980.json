@@ -1,0 +1,47 @@
+{
+ "question": "Are there any scrape or data quality problems today?",
+ "text": "Scrape failure rate in all platforms and zones over day 89 was 4.6% across 812 attempts, against a typical 3.1% [E1].\nNo platform-zone-day crossed the degradation threshold [E1].\nLimit: scrapes that were silently stale but logged as successful cannot be detected from the logs.",
+ "abstained": false,
+ "abstain_reason": "",
+ "warnings": [],
+ "evidence": [
+  {
+   "id": "E1",
+   "tool": "data_quality",
+   "tables": [
+    "scrape_log",
+    "dim_location"
+   ],
+   "params": {
+    "platform": null,
+    "zone": null,
+    "d0": 89,
+    "d1": 89
+   },
+   "values": {
+    "attempts": 812,
+    "failed": 37,
+    "fail_rate_pct": 4.6,
+    "typical_fail_rate_pct": 3.1,
+    "n_degraded_cell_days": 0,
+    "degraded": []
+   },
+   "as_of_day": 89,
+   "row_count": 24,
+   "sql": null,
+   "flags": [],
+   "note": "failure = failed scrape attempts / attempts (unserviceable excluded); degraded = rate >= 20% and >= 3x its own typical rate"
+  }
+ ],
+ "generator": "template",
+ "grounded": true,
+ "grounding_notes": "",
+ "fallback_reason": "",
+ "intent": "data_quality",
+ "as_of": 89,
+ "latency_ms": 9.3,
+ "tokens_in": 0,
+ "tokens_out": 0,
+ "cached": false,
+ "data_digest": "3f1b674dec220724"
+}

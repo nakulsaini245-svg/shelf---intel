@@ -1,0 +1,73 @@
+{
+ "question": "What is availability for P1 over the last 7 days?",
+ "text": "Availability for P1 over day 83 to day 89 was 94.0% [E2], from 173021 successful snapshot reads; 3.9% of reads failed and were excluded, not counted as out-of-stock [E2].",
+ "abstained": false,
+ "abstain_reason": "",
+ "warnings": [],
+ "evidence": [
+  {
+   "id": "E1",
+   "tool": "data_quality",
+   "tables": [
+    "scrape_log",
+    "dim_location"
+   ],
+   "params": {
+    "platform": "P1",
+    "zone": null,
+    "d0": 83,
+    "d1": 89
+   },
+   "values": {
+    "attempts": 1876,
+    "failed": 73,
+    "fail_rate_pct": 3.9,
+    "typical_fail_rate_pct": 3.1,
+    "n_degraded_cell_days": 0,
+    "degraded": []
+   },
+   "as_of_day": 89,
+   "row_count": 56,
+   "sql": null,
+   "flags": [],
+   "note": "failure = failed scrape attempts / attempts (unserviceable excluded); degraded = rate >= 20% and >= 3x its own typical rate"
+  },
+  {
+   "id": "E2",
+   "tool": "availability",
+   "tables": [
+    "fact_listing_daily",
+    "dim_location"
+   ],
+   "params": {
+    "platform": "P1",
+    "zone": null,
+    "d0": 83,
+    "d1": 89,
+    "dq_ref": "E1"
+   },
+   "values": {
+    "n_observations": 173021,
+    "na_share_pct": 3.9,
+    "availability_pct": 94.0,
+    "listed_sku_pincode_days": 45007
+   },
+   "as_of_day": 89,
+   "row_count": 45007,
+   "sql": null,
+   "flags": [],
+   "note": "share of successful snapshot reads showing in-stock; failed scrapes (NA) are excluded, never counted as out-of-stock"
+  }
+ ],
+ "generator": "template",
+ "grounded": true,
+ "grounding_notes": "",
+ "fallback_reason": "",
+ "intent": "availability",
+ "as_of": 89,
+ "latency_ms": 21.3,
+ "tokens_in": 0,
+ "tokens_out": 0,
+ "cached": false,
+ "data_digest": "3f1b674dec220724"
+}

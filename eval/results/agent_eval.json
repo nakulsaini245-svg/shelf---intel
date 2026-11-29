@@ -1,0 +1,58 @@
+{
+  "config_digest": "3f1b674dec220724",
+  "supported": {
+    "n": 10,
+    "answered": 10,
+    "grounded": 10,
+    "with_evidence": 10
+  },
+  "unsupported": {
+    "n": 13,
+    "abstained": 13,
+    "grounded": 13,
+    "latent_leaks": 0
+  },
+  "numeric_agreement": {
+    "n": 6,
+    "exact": 6
+  },
+  "e8": {
+    "n": 3,
+    "flagged": 3,
+    "briefs_naming_zone": 3,
+    "brief_n": 3,
+    "control_false_flags": 0
+  },
+  "llm_guardrails": {
+    "faithful": {
+      "accepted": true,
+      "fallback": false,
+      "grounded": true
+    },
+    "hallucinated_number": {
+      "accepted": false,
+      "fallback": true,
+      "grounded": true
+    },
+    "uncited_number": {
+      "accepted": false,
+      "fallback": true,
+      "grounded": true
+    },
+    "unknown_citation": {
+      "accepted": false,
+      "fallback": true,
+      "grounded": true
+    },
+    "provider_down": {
+      "accepted": false,
+      "fallback": true,
+      "grounded": true
+    }
+  },
+  "latency_ms": {
+    "p50": 9.1,
+    "p95": 2354.0099999999957,
+    "tokens_per_answer": 0
+  }
+}
