@@ -15,7 +15,7 @@ def build(store: DataStore, log: EvidenceLog, as_of: int) -> tuple[str, dict]:
     # 1. data health first: it decides how far to trust everything below
     lines.append("## 1. Data health")
     dq_ev = None
-    if store.has_data:
+    if store.has_dq:
         dq_ev = tools.data_quality(store, log, None, None, as_of - 1, as_of).evidence
         deg = [d for d in dq_ev.values.get("degraded", []) if d["day"] in (as_of - 1, as_of)]
         meta["degraded_cells"] = len(deg)
@@ -28,7 +28,7 @@ def build(store: DataStore, log: EvidenceLog, as_of: int) -> tuple[str, dict]:
         else:
             lines.append(f"No scrape degradation detected on the last two days (failure rate {dq_ev.values['fail_rate_pct']}%) [{dq_ev.id}].")
     else:
-        lines.append("Raw tables are not loaded, so data health cannot be checked; incident estimates below are from a saved snapshot.")
+        lines.append("Scrape health is not available in this snapshot, so data health cannot be checked; incident estimates below are from a saved snapshot.")
     lines.append("Limit: scrapes that were silently stale but logged as successful cannot be detected from the logs.")
     # 2. actions
     inc = tools.top_incidents(store, log, as_of, k=10, lookback=LOOKBACK_DAYS)

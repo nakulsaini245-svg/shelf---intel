@@ -237,7 +237,7 @@ def top_incidents(store: DataStore, log: EvidenceLog, as_of: int, k: int = 5, pl
         inc = inc[inc["zone_id"] == zone]
     inc = inc.sort_values("net_benefit_rs", ascending=False)
     names = (lambda p: f"P{p + 1}")
-    zl = store.zone_labels if store.has_data else {}
+    zl = store.zone_labels if store.has_labels else {}
     rows = {}
     for n, r in enumerate(inc.head(k).itertuples(), 1):
         rows[f"item{n}"] = dict(

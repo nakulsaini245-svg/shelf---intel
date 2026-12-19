@@ -9,3 +9,12 @@ test:        ## fast tests
 	python -m pytest
 test-all:    ## include the full-scale marginals test
 	python -m pytest -m "slow or not slow"
+
+# --- Week 4 app
+assets:        ## build the observed-only bundle the deployed app needs (needs data/world_v1)
+	python -m api.assets --data data/world_v1 --out app/assets
+api:           ## http://127.0.0.1:8000/docs
+	uvicorn api.main:app --reload
+app:           ## http://localhost:8501
+	streamlit run app/streamlit_app.py
+.PHONY: assets api app

@@ -1,0 +1,889 @@
+{
+ "config_digest": "3f1b674dec220724",
+ "n_days": 90,
+ "start_date": "2026-08-23",
+ "seed": 20261121,
+ "platforms": [
+  "P1",
+  "P2",
+  "P3"
+ ],
+ "zones": {
+  "0": "South Delhi",
+  "1": "Central Delhi",
+  "2": "West Delhi",
+  "3": "East Delhi",
+  "4": "North Delhi",
+  "5": "Noida",
+  "6": "Gurugram",
+  "7": "Ghaziabad-Faridabad"
+ },
+ "subcategories": [
+  "chaach",
+  "cheese",
+  "curd",
+  "milk",
+  "paneer"
+ ],
+ "brands": {
+  "0": "Arvana",
+  "1": "Milkora",
+  "2": "Pure Pastures",
+  "3": "Krishi Valley",
+  "4": "Haveli Naturals",
+  "5": "Doodhwala Co",
+  "6": "Lotus Creamery",
+  "7": "FreshNest",
+  "8": "CityBasket Select"
+ },
+ "focal_brand": 0,
+ "skus": [
+  {
+   "sku_id": 0,
+   "name": "Arvana classic paneer 200g",
+   "subcategory": "paneer",
+   "brand_id": 0
+  },
+  {
+   "sku_id": 1,
+   "name": "Arvana classic paneer 1000g",
+   "subcategory": "paneer",
+   "brand_id": 0
+  },
+  {
+   "sku_id": 2,
+   "name": "Arvana low-fat paneer 1000g",
+   "subcategory": "paneer",
+   "brand_id": 0
+  },
+  {
+   "sku_id": 3,
+   "name": "Milkora classic paneer 1000g",
+   "subcategory": "paneer",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 4,
+   "name": "Milkora low-fat paneer 200g",
+   "subcategory": "paneer",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 5,
+   "name": "Milkora low-fat paneer 400g",
+   "subcategory": "paneer",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 6,
+   "name": "Pure Pastures classic paneer 400g",
+   "subcategory": "paneer",
+   "brand_id": 2
+  },
+  {
+   "sku_id": 7,
+   "name": "Pure Pastures low-fat paneer 200g",
+   "subcategory": "paneer",
+   "brand_id": 2
+  },
+  {
+   "sku_id": 8,
+   "name": "Pure Pastures low-fat paneer 400g",
+   "subcategory": "paneer",
+   "brand_id": 2
+  },
+  {
+   "sku_id": 9,
+   "name": "Krishi Valley classic paneer 200g",
+   "subcategory": "paneer",
+   "brand_id": 3
+  },
+  {
+   "sku_id": 10,
+   "name": "Krishi Valley low-fat paneer 1000g",
+   "subcategory": "paneer",
+   "brand_id": 3
+  },
+  {
+   "sku_id": 11,
+   "name": "Haveli Naturals classic paneer 200g",
+   "subcategory": "paneer",
+   "brand_id": 4
+  },
+  {
+   "sku_id": 12,
+   "name": "Haveli Naturals classic paneer 1000g",
+   "subcategory": "paneer",
+   "brand_id": 4
+  },
+  {
+   "sku_id": 13,
+   "name": "Haveli Naturals low-fat paneer 200g",
+   "subcategory": "paneer",
+   "brand_id": 4
+  },
+  {
+   "sku_id": 14,
+   "name": "Doodhwala Co classic paneer 400g",
+   "subcategory": "paneer",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 15,
+   "name": "Doodhwala Co classic paneer 1000g",
+   "subcategory": "paneer",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 16,
+   "name": "Doodhwala Co low-fat paneer 200g",
+   "subcategory": "paneer",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 17,
+   "name": "Doodhwala Co low-fat paneer 400g",
+   "subcategory": "paneer",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 18,
+   "name": "Doodhwala Co low-fat paneer 1000g",
+   "subcategory": "paneer",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 19,
+   "name": "Lotus Creamery low-fat paneer 1000g",
+   "subcategory": "paneer",
+   "brand_id": 6
+  },
+  {
+   "sku_id": 20,
+   "name": "FreshNest classic paneer 200g",
+   "subcategory": "paneer",
+   "brand_id": 7
+  },
+  {
+   "sku_id": 21,
+   "name": "CityBasket Select classic paneer 200g",
+   "subcategory": "paneer",
+   "brand_id": 8
+  },
+  {
+   "sku_id": 22,
+   "name": "CityBasket Select classic paneer 400g",
+   "subcategory": "paneer",
+   "brand_id": 8
+  },
+  {
+   "sku_id": 23,
+   "name": "CityBasket Select low-fat paneer 400g",
+   "subcategory": "paneer",
+   "brand_id": 8
+  },
+  {
+   "sku_id": 24,
+   "name": "CityBasket Select low-fat paneer 1000g",
+   "subcategory": "paneer",
+   "brand_id": 8
+  },
+  {
+   "sku_id": 25,
+   "name": "Arvana block cheese 200g",
+   "subcategory": "cheese",
+   "brand_id": 0
+  },
+  {
+   "sku_id": 26,
+   "name": "Arvana block cheese 400g",
+   "subcategory": "cheese",
+   "brand_id": 0
+  },
+  {
+   "sku_id": 27,
+   "name": "Arvana spread cheese 1000g",
+   "subcategory": "cheese",
+   "brand_id": 0
+  },
+  {
+   "sku_id": 28,
+   "name": "Milkora slices cheese 400g",
+   "subcategory": "cheese",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 29,
+   "name": "Milkora slices cheese 1000g",
+   "subcategory": "cheese",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 30,
+   "name": "Milkora block cheese 200g",
+   "subcategory": "cheese",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 31,
+   "name": "Milkora block cheese 400g",
+   "subcategory": "cheese",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 32,
+   "name": "Milkora block cheese 1000g",
+   "subcategory": "cheese",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 33,
+   "name": "Pure Pastures slices cheese 1000g",
+   "subcategory": "cheese",
+   "brand_id": 2
+  },
+  {
+   "sku_id": 34,
+   "name": "Krishi Valley block cheese 1000g",
+   "subcategory": "cheese",
+   "brand_id": 3
+  },
+  {
+   "sku_id": 35,
+   "name": "Krishi Valley spread cheese 400g",
+   "subcategory": "cheese",
+   "brand_id": 3
+  },
+  {
+   "sku_id": 36,
+   "name": "Haveli Naturals slices cheese 400g",
+   "subcategory": "cheese",
+   "brand_id": 4
+  },
+  {
+   "sku_id": 37,
+   "name": "Doodhwala Co slices cheese 200g",
+   "subcategory": "cheese",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 38,
+   "name": "Doodhwala Co block cheese 1000g",
+   "subcategory": "cheese",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 39,
+   "name": "Doodhwala Co spread cheese 200g",
+   "subcategory": "cheese",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 40,
+   "name": "Doodhwala Co spread cheese 400g",
+   "subcategory": "cheese",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 41,
+   "name": "Lotus Creamery block cheese 200g",
+   "subcategory": "cheese",
+   "brand_id": 6
+  },
+  {
+   "sku_id": 42,
+   "name": "Lotus Creamery block cheese 400g",
+   "subcategory": "cheese",
+   "brand_id": 6
+  },
+  {
+   "sku_id": 43,
+   "name": "Lotus Creamery spread cheese 200g",
+   "subcategory": "cheese",
+   "brand_id": 6
+  },
+  {
+   "sku_id": 44,
+   "name": "Lotus Creamery spread cheese 400g",
+   "subcategory": "cheese",
+   "brand_id": 6
+  },
+  {
+   "sku_id": 45,
+   "name": "FreshNest slices cheese 200g",
+   "subcategory": "cheese",
+   "brand_id": 7
+  },
+  {
+   "sku_id": 46,
+   "name": "FreshNest slices cheese 400g",
+   "subcategory": "cheese",
+   "brand_id": 7
+  },
+  {
+   "sku_id": 47,
+   "name": "FreshNest block cheese 400g",
+   "subcategory": "cheese",
+   "brand_id": 7
+  },
+  {
+   "sku_id": 48,
+   "name": "FreshNest spread cheese 200g",
+   "subcategory": "cheese",
+   "brand_id": 7
+  },
+  {
+   "sku_id": 49,
+   "name": "FreshNest spread cheese 400g",
+   "subcategory": "cheese",
+   "brand_id": 7
+  },
+  {
+   "sku_id": 50,
+   "name": "CityBasket Select slices cheese 400g",
+   "subcategory": "cheese",
+   "brand_id": 8
+  },
+  {
+   "sku_id": 51,
+   "name": "CityBasket Select slices cheese 1000g",
+   "subcategory": "cheese",
+   "brand_id": 8
+  },
+  {
+   "sku_id": 52,
+   "name": "CityBasket Select block cheese 1000g",
+   "subcategory": "cheese",
+   "brand_id": 8
+  },
+  {
+   "sku_id": 53,
+   "name": "CityBasket Select spread cheese 200g",
+   "subcategory": "cheese",
+   "brand_id": 8
+  },
+  {
+   "sku_id": 54,
+   "name": "CityBasket Select spread cheese 400g",
+   "subcategory": "cheese",
+   "brand_id": 8
+  },
+  {
+   "sku_id": 55,
+   "name": "Arvana classic curd 400g",
+   "subcategory": "curd",
+   "brand_id": 0
+  },
+  {
+   "sku_id": 56,
+   "name": "Arvana classic curd 1000g",
+   "subcategory": "curd",
+   "brand_id": 0
+  },
+  {
+   "sku_id": 57,
+   "name": "Arvana greek curd 200g",
+   "subcategory": "curd",
+   "brand_id": 0
+  },
+  {
+   "sku_id": 58,
+   "name": "Milkora classic curd 200g",
+   "subcategory": "curd",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 59,
+   "name": "Milkora greek curd 200g",
+   "subcategory": "curd",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 60,
+   "name": "Milkora greek curd 1000g",
+   "subcategory": "curd",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 61,
+   "name": "Milkora probiotic curd 200g",
+   "subcategory": "curd",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 62,
+   "name": "Milkora probiotic curd 1000g",
+   "subcategory": "curd",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 63,
+   "name": "Pure Pastures classic curd 200g",
+   "subcategory": "curd",
+   "brand_id": 2
+  },
+  {
+   "sku_id": 64,
+   "name": "Pure Pastures classic curd 400g",
+   "subcategory": "curd",
+   "brand_id": 2
+  },
+  {
+   "sku_id": 65,
+   "name": "Pure Pastures greek curd 200g",
+   "subcategory": "curd",
+   "brand_id": 2
+  },
+  {
+   "sku_id": 66,
+   "name": "Pure Pastures greek curd 400g",
+   "subcategory": "curd",
+   "brand_id": 2
+  },
+  {
+   "sku_id": 67,
+   "name": "Pure Pastures probiotic curd 200g",
+   "subcategory": "curd",
+   "brand_id": 2
+  },
+  {
+   "sku_id": 68,
+   "name": "Krishi Valley classic curd 1000g",
+   "subcategory": "curd",
+   "brand_id": 3
+  },
+  {
+   "sku_id": 69,
+   "name": "Krishi Valley greek curd 200g",
+   "subcategory": "curd",
+   "brand_id": 3
+  },
+  {
+   "sku_id": 70,
+   "name": "Krishi Valley probiotic curd 400g",
+   "subcategory": "curd",
+   "brand_id": 3
+  },
+  {
+   "sku_id": 71,
+   "name": "Haveli Naturals classic curd 200g",
+   "subcategory": "curd",
+   "brand_id": 4
+  },
+  {
+   "sku_id": 72,
+   "name": "Haveli Naturals classic curd 400g",
+   "subcategory": "curd",
+   "brand_id": 4
+  },
+  {
+   "sku_id": 73,
+   "name": "Haveli Naturals greek curd 200g",
+   "subcategory": "curd",
+   "brand_id": 4
+  },
+  {
+   "sku_id": 74,
+   "name": "Doodhwala Co classic curd 200g",
+   "subcategory": "curd",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 75,
+   "name": "Doodhwala Co classic curd 400g",
+   "subcategory": "curd",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 76,
+   "name": "Doodhwala Co greek curd 400g",
+   "subcategory": "curd",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 77,
+   "name": "Doodhwala Co probiotic curd 200g",
+   "subcategory": "curd",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 78,
+   "name": "Lotus Creamery classic curd 200g",
+   "subcategory": "curd",
+   "brand_id": 6
+  },
+  {
+   "sku_id": 79,
+   "name": "Lotus Creamery greek curd 400g",
+   "subcategory": "curd",
+   "brand_id": 6
+  },
+  {
+   "sku_id": 80,
+   "name": "FreshNest classic curd 400g",
+   "subcategory": "curd",
+   "brand_id": 7
+  },
+  {
+   "sku_id": 81,
+   "name": "CityBasket Select classic curd 200g",
+   "subcategory": "curd",
+   "brand_id": 8
+  },
+  {
+   "sku_id": 82,
+   "name": "CityBasket Select greek curd 400g",
+   "subcategory": "curd",
+   "brand_id": 8
+  },
+  {
+   "sku_id": 83,
+   "name": "CityBasket Select probiotic curd 200g",
+   "subcategory": "curd",
+   "brand_id": 8
+  },
+  {
+   "sku_id": 84,
+   "name": "CityBasket Select probiotic curd 400g",
+   "subcategory": "curd",
+   "brand_id": 8
+  },
+  {
+   "sku_id": 85,
+   "name": "Arvana masala chaach 500ml",
+   "subcategory": "chaach",
+   "brand_id": 0
+  },
+  {
+   "sku_id": 86,
+   "name": "Arvana masala chaach 1000ml",
+   "subcategory": "chaach",
+   "brand_id": 0
+  },
+  {
+   "sku_id": 87,
+   "name": "Milkora plain chaach 200ml",
+   "subcategory": "chaach",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 88,
+   "name": "Milkora masala chaach 500ml",
+   "subcategory": "chaach",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 89,
+   "name": "Pure Pastures plain chaach 200ml",
+   "subcategory": "chaach",
+   "brand_id": 2
+  },
+  {
+   "sku_id": 90,
+   "name": "Krishi Valley plain chaach 200ml",
+   "subcategory": "chaach",
+   "brand_id": 3
+  },
+  {
+   "sku_id": 91,
+   "name": "Krishi Valley masala chaach 200ml",
+   "subcategory": "chaach",
+   "brand_id": 3
+  },
+  {
+   "sku_id": 92,
+   "name": "Haveli Naturals plain chaach 200ml",
+   "subcategory": "chaach",
+   "brand_id": 4
+  },
+  {
+   "sku_id": 93,
+   "name": "Doodhwala Co plain chaach 200ml",
+   "subcategory": "chaach",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 94,
+   "name": "Doodhwala Co plain chaach 1000ml",
+   "subcategory": "chaach",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 95,
+   "name": "Doodhwala Co masala chaach 500ml",
+   "subcategory": "chaach",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 96,
+   "name": "Lotus Creamery masala chaach 1000ml",
+   "subcategory": "chaach",
+   "brand_id": 6
+  },
+  {
+   "sku_id": 97,
+   "name": "FreshNest plain chaach 1000ml",
+   "subcategory": "chaach",
+   "brand_id": 7
+  },
+  {
+   "sku_id": 98,
+   "name": "FreshNest masala chaach 200ml",
+   "subcategory": "chaach",
+   "brand_id": 7
+  },
+  {
+   "sku_id": 99,
+   "name": "FreshNest masala chaach 500ml",
+   "subcategory": "chaach",
+   "brand_id": 7
+  },
+  {
+   "sku_id": 100,
+   "name": "Arvana full-cream milk 1000ml",
+   "subcategory": "milk",
+   "brand_id": 0
+  },
+  {
+   "sku_id": 101,
+   "name": "Arvana toned milk 1000ml",
+   "subcategory": "milk",
+   "brand_id": 0
+  },
+  {
+   "sku_id": 102,
+   "name": "Arvana double-toned milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 0
+  },
+  {
+   "sku_id": 103,
+   "name": "Milkora full-cream milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 104,
+   "name": "Milkora toned milk 1000ml",
+   "subcategory": "milk",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 105,
+   "name": "Milkora double-toned milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 106,
+   "name": "Milkora double-toned milk 1000ml",
+   "subcategory": "milk",
+   "brand_id": 1
+  },
+  {
+   "sku_id": 107,
+   "name": "Pure Pastures full-cream milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 2
+  },
+  {
+   "sku_id": 108,
+   "name": "Pure Pastures toned milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 2
+  },
+  {
+   "sku_id": 109,
+   "name": "Pure Pastures toned milk 1000ml",
+   "subcategory": "milk",
+   "brand_id": 2
+  },
+  {
+   "sku_id": 110,
+   "name": "Krishi Valley full-cream milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 3
+  },
+  {
+   "sku_id": 111,
+   "name": "Krishi Valley full-cream milk 1000ml",
+   "subcategory": "milk",
+   "brand_id": 3
+  },
+  {
+   "sku_id": 112,
+   "name": "Krishi Valley toned milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 3
+  },
+  {
+   "sku_id": 113,
+   "name": "Krishi Valley toned milk 1000ml",
+   "subcategory": "milk",
+   "brand_id": 3
+  },
+  {
+   "sku_id": 114,
+   "name": "Krishi Valley double-toned milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 3
+  },
+  {
+   "sku_id": 115,
+   "name": "Haveli Naturals full-cream milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 4
+  },
+  {
+   "sku_id": 116,
+   "name": "Haveli Naturals double-toned milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 4
+  },
+  {
+   "sku_id": 117,
+   "name": "Haveli Naturals double-toned milk 1000ml",
+   "subcategory": "milk",
+   "brand_id": 4
+  },
+  {
+   "sku_id": 118,
+   "name": "Doodhwala Co full-cream milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 119,
+   "name": "Doodhwala Co toned milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 120,
+   "name": "Doodhwala Co double-toned milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 5
+  },
+  {
+   "sku_id": 121,
+   "name": "Lotus Creamery full-cream milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 6
+  },
+  {
+   "sku_id": 122,
+   "name": "Lotus Creamery full-cream milk 1000ml",
+   "subcategory": "milk",
+   "brand_id": 6
+  },
+  {
+   "sku_id": 123,
+   "name": "Lotus Creamery toned milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 6
+  },
+  {
+   "sku_id": 124,
+   "name": "Lotus Creamery toned milk 1000ml",
+   "subcategory": "milk",
+   "brand_id": 6
+  },
+  {
+   "sku_id": 125,
+   "name": "Lotus Creamery double-toned milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 6
+  },
+  {
+   "sku_id": 126,
+   "name": "FreshNest full-cream milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 7
+  },
+  {
+   "sku_id": 127,
+   "name": "FreshNest full-cream milk 1000ml",
+   "subcategory": "milk",
+   "brand_id": 7
+  },
+  {
+   "sku_id": 128,
+   "name": "FreshNest toned milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 7
+  },
+  {
+   "sku_id": 129,
+   "name": "FreshNest double-toned milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 7
+  },
+  {
+   "sku_id": 130,
+   "name": "FreshNest double-toned milk 1000ml",
+   "subcategory": "milk",
+   "brand_id": 7
+  },
+  {
+   "sku_id": 131,
+   "name": "CityBasket Select full-cream milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 8
+  },
+  {
+   "sku_id": 132,
+   "name": "CityBasket Select full-cream milk 1000ml",
+   "subcategory": "milk",
+   "brand_id": 8
+  },
+  {
+   "sku_id": 133,
+   "name": "CityBasket Select toned milk 500ml",
+   "subcategory": "milk",
+   "brand_id": 8
+  },
+  {
+   "sku_id": 134,
+   "name": "CityBasket Select double-toned milk 1000ml",
+   "subcategory": "milk",
+   "brand_id": 8
+  }
+ ],
+ "signals": {
+  "avail": {
+   "label": "Availability (share of successful reads in stock)",
+   "unit": "share",
+   "banded": true
+  },
+  "focal_units": {
+   "label": "Focal brand sell-out (units/day, first-party)",
+   "unit": "units",
+   "banded": true
+  },
+  "price": {
+   "label": "Shelf price, non-promo rows (Rs, subcategory mean)",
+   "unit": "Rs",
+   "banded": true
+  },
+  "price_all": {
+   "label": "Shelf price incl. promo rows (Rs, subcategory mean)",
+   "unit": "Rs",
+   "banded": false
+  },
+  "promo": {
+   "label": "Focal brand promo share of listings",
+   "unit": "share",
+   "banded": false
+  },
+  "share": {
+   "label": "Competitor brand share of sponsored slots",
+   "unit": "share",
+   "banded": true
+  },
+  "scrape": {
+   "label": "Scrape failure rate",
+   "unit": "share",
+   "banded": true
+  }
+ }
+}

@@ -46,11 +46,11 @@ _STOP = {"i", "p", "sql", "what", "how", "which", "show", "tell", "are", "is", "
 def _unknown_scope(q: str, store: DataStore) -> str | None:
     """A named platform or place we do not have must not be silently dropped (that would answer for the wrong scope)."""
     m = re.search(r"\bp(\d+)\b|platform\s*(\d+)", q.lower())
-    if m and store.has_data:
+    if m and store.has_labels:
         n = int(m.group(1) or m.group(2))
         if not 1 <= n <= len(store.platforms):
             return f"platform P{n} does not exist; the data has P1 to P{len(store.platforms)}"
-    if store.has_data:
+    if store.has_labels:
         labels = [l.lower() for l in store.zone_labels.values()]
         for name in re.findall(r"\b(?:in|for|at|of)\s+((?:[A-Z][a-zA-Z-]+)(?:\s+[A-Z][a-zA-Z-]+)*)", q):
             low = name.lower()
@@ -79,7 +79,7 @@ def parse(q: str, store: DataStore, as_of: int | None = None) -> Intent:
     m = re.search(r"\bp([1-9])\b|platform\s*([1-9])", ql)
     if m:
         it.platform = int(m.group(1) or m.group(2)) - 1
-    if store.has_data:
+    if store.has_labels:
         for z, lab in store.zone_labels.items():
             if lab.lower() in ql:
                 it.zone = z

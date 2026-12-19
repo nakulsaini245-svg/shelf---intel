@@ -153,6 +153,8 @@ class DataStore:
         self._dq: pd.DataFrame | None = None
         self._inc_cache: dict[int, pd.DataFrame] = {}
         self._engine: SqlEngine | None = None
+        self._platforms: list[str] | None = None          # snapshot mode: injected from saved assets (no raw tables)
+        self._zone_labels: dict[int, str] | None = None
         self.manifest = json.loads((self.data_dir / "manifest.json").read_text()) if self.data_dir else {}
         self.incident_file = Path(incident_file) if incident_file else None
         self.snapshot_incidents: pd.DataFrame | None = None
@@ -200,12 +202,30 @@ class DataStore:
     def day_of(self, date: str) -> int:
         return int((pd.Timestamp(date) - self.start_date).days)
 
+    def attach_snapshot_dims(self, platforms: list[str], zone_labels: dict[int, str], dq: pd.DataFrame | None = None) -> None:
+        """Snapshot mode: supply dimension labels and the saved scrape-health table so data-quality flags work without raw tables."""
+        self._platforms, self._zone_labels = list(platforms), {int(k): v for k, v in zone_labels.items()}
+        if dq is not None:
+            self._dq = dq
+
+    @property
+    def has_labels(self) -> bool:
+        return self.has_data or self._zone_labels is not None
+
+    @property
+    def has_dq(self) -> bool:
+        return self.has_data or self._dq is not None
+
     @property
     def platforms(self) -> list[str]:
+        if self._platforms is not None:
+            return self._platforms
         return [f"P{i + 1}" for i in range(int(self.obs["fact_listing_daily"]["platform_id"].max()))]
 
     @property
     def zone_labels(self) -> dict[int, str]:
+        if self._zone_labels is not None:
+            return self._zone_labels
         loc = self.obs["dim_location"]
         return {int(z): str(l) for z, l in loc.drop_duplicates("zone_id")[["zone_id", "zone_label"]].itertuples(index=False)}
 
